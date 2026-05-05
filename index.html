@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Home | Sophia Skoufaki</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <div class="site-branding">
+      <h1>Sophia Skoufaki</h1>
+      <p>Applied linguist</p>
+    </div>
+    <button class="menu-toggle" onclick="document.querySelector('.main-nav').classList.toggle('active')">Menu +</button>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="current-research.html">Current research</a></li>
+        <li><a href="past-research.html">Past research</a></li>
+        <li><a href="phd-supervision.html">PhD supervision</a></li>
+        <li><a href="publications.html">Publications</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+
+  <!-- Hero image -->
+  <div class="hero-image">
+    <img src="images/hero-home.jpg" alt="Scrabble tiles spelling research-related words">
+    <p class="photo-credit">Photo by <a href="https://unsplash.com/@brett_jordan" target="_blank" rel="noopener">Brett Jordan</a>, Unsplash</p>
+  </div>
+
+  <!-- Profile area -->
+  <div class="profile-area">
+    <div class="profile-photo">
+      <img src="images/profile.jpg" alt="Sophia Skoufaki">
+    </div>
+    <div class="profile-links">
+      <a href="mailto:sskouf@essex.ac.uk">sskouf@essex.ac.uk</a>
+      <a href="https://twitter.com/SophiaSkoufaki" target="_blank" rel="noopener">@SophiaSkoufaki</a>
+      <a href="https://www.linkedin.com/in/sophia-skoufaki/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://www.researchgate.net/profile/Sophia-Skoufaki" target="_blank" rel="noopener">ResearchGate</a>
+      <a href="https://orcid.org/0000-0002-9992-3977" target="_blank" rel="noopener">Orchid iD</a>
+    </div>
+  </div>
+
+  <div class="content-section">
+    <p class="intro-text">How do university students learn English academic words? What do they know about polysemous English academic words? How do English language teachers assess their students' writing for coherence? These questions are the main impetus of my current research.</p>
+
+    <h2>Work</h2>
+    <p>I am an applied linguist specializing in second-language vocabulary studies. My secondary research focus is on how readers come to perceive a text as coherent or not.</p>
+
+    <p>I am an Associate Supervisor in the Department of Language and Linguistics at the University of Essex, UK. Since July 2024, I am also a Visiting Fellow in the same department. I previously worked as a Lecturer in Applied Linguistics at the same university. I am also the External Examiner for the MA Applied Linguistics course at Canterbury Christ Church University, UK.</p>
+
+    <p>Before joining the University of Essex, I worked as a Postdoctoral Research Fellow at National Taiwan University. I was a member of the team which created and conducted research on the LTTC English Learner Corpus. Previously, I designed and taught theoretical and applied linguistics courses first as a Visiting Lecturer and then as a Lecturer in Linguistics at the University of Greenwich. I have taught blended-learning courses in linguistics and other social sciences as an Associate Lecturer at the Open University.</p>
+
+    <p>Between my MPhil and PhD studies I worked as an English language teacher in Athens, Greece. During my PhD studies I worked as an English language teacher in Cambridge, UK. I also worked as an item writer for ASSET Languages, a former language testing company in Cambridge.</p>
+
+    <p>I contribute to Open Access journal publishing in various roles. I am the Associate Editor responsible for the 'Global Perspectives on Local Issues' section of <em>TESOL Communications</em>, one of the journals of TESOL Union. I am on the Editorial Board of <em>Frontiers in Education</em> and on the Board of Reviewers of <em>TESL-EJ</em>.</p>
+
+    <p>I am a member of the Oxford English Dictionary Researchers Advisory Group.</p>
+
+    <h2>Studies</h2>
+    <p>I did my undergraduate studies in English Studies (i.e., English Literature and Linguistics) at the National and Kapodistrian University of Athens, Greece. I then did my postgraduate studies (MPhil, PhD) in Applied Linguistics at the University of Cambridge. My PhD thesis examined the comprehension, learning and teaching of English idiomatic expressions from a Cognitive Linguistics perspective.</p>
+  </div>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>&copy; Sophia Skoufaki</p>
+  </div>
+</footer>
+
+<div class="cookie-banner" id="cookieBanner">
+  <div class="cookie-text">We use cookies to personalise content and ads, to provide social media features and to analyse our traffic. We also share information about your use of our site with our social media, advertising and analytics partners.</div>
+  <div class="cookie-buttons">
+    <a href="#">Cookies settings</a>
+    <button class="cookie-accept" onclick="acceptCookies()">Accept</button>
+  </div>
+</div>
+
+<script>
+function acceptCookies() {
+  localStorage.setItem('cookieConsent', 'true');
+  document.getElementById('cookieBanner').classList.add('hidden');
+}
+
+if (localStorage.getItem('cookieConsent') === 'true') {
+  document.getElementById('cookieBanner').classList.add('hidden');
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Current research | Sophia Skoufaki</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <div class="site-branding">
+      <h1>Sophia Skoufaki</h1>
+      <p>Applied linguist</p>
+    </div>
+    <button class="menu-toggle" onclick="document.querySelector('.main-nav').classList.toggle('active')">Menu +</button>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="current-research.html" class="active">Current research</a></li>
+        <li><a href="past-research.html">Past research</a></li>
+        <li><a href="phd-supervision.html">PhD supervision</a></li>
+        <li><a href="publications.html">Publications</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+
+  <h1 class="page-title">Current research</h1>
+
+  <div class="hero-image">
+    <img src="images/hero-current.jpg" alt="Three ceramic owl figurines">
+    <p class="photo-credit">Photo by <a href="https://unsplash.com/@zorlutuna" target="_blank" rel="noopener">Zorlu Tuna Koç</a>, Unsplash</p>
+  </div>
+
+  <div class="content-section">
+    <p>My current research examines English academic vocabulary (its use and testing) and writing assessment. These seemingly disparate topics are unified by my interest in language learning, teaching and assessment.</p>
+
+    <h2>English academic vocabulary</h2>
+    <p>My current focus is on English academic vocabulary with a view to inform English for Academic Purposes (EAP) instruction. This research focus is motivated by these facts: a) academic vocabulary knowledge has been found to predict performance in academic tasks (e.g., essays, presentations) and in overall performance at university (i.e., grade point averages) and b) English academic vocabulary learning and use is perceived as a challenge by students at English as a Medium of Instruction (EMI) universities and can be challenging for native speakers as well.</p>
+
+    <h3>Validating a test of polysemous English academic words</h3>
+    <p>This project validates a test of polysemous English academic words that I designed. The validation of the test is done at universities in the UK and China. I am the PI and collaborators are <a href="https://www.bbk.ac.uk/our-staff/profile/8668395/bojana-petric">Professor Bojana Petric</a> (Birkbeck, University of London), <a href="https://researchportal.bath.ac.uk/en/persons/reka-ratkaine-jablonkai">Dr Reka Jablonskai</a> (University of Bath), <a href="https://www.mmu.ac.uk/staff/profile/dr-niall-curry">Dr Niall Curry</a> (Manchester Metropolitan University), Mr Weizhong Wu</a> (Beihang University) (<a href="mailto:wuweizhong@buaa.edu.cn">wuweizhong@buaa.edu.cn</a>), and Ms Jia Ning</a> (Shenyang University of Technology). This project was partly funded by the Education Strategy Fund and the Undergraduate Research Opportunities scheme of the University of Essex, in recognition of the potential this research has for EAP teaching.</p>
+
+    <h3>Meanings of polysemous academic words in academic vs everyday language</h3>
+    <p>In addition to technical meanings and meanings that are shared across academic disciplines, academic words have meanings used in everyday life too. My other current project on English academic vocabulary examines which meanings of a sample of polysemous words occur/dominate in specific disciplines and which in general English.</p>
+
+    <h2>Coherence in the eyes of EFL teachers</h2>
+    <p>My earlier research on coherence error identification with the help of linguistic theories of coherence (e.g., <a href="https://sophiaskoufaki.com/wp-content/uploads/2020/07/tt1589-skoufaki-f-ss.pdf">Skoufaki, 2020</a>) has led to a new research interest: I have recently examined teachers' conceptualisations of coherence in writing and how they go about providing feedback and marking EFL learners' writing for coherence. EFL teachers located coherence errors in paragraphs written by low-intermediate EFL learners and gave each of them a mark for coherence. They were also interviewed about what 'coherence' means to them and asked to comment on some of the feedback and marking in the aforementioned task. I am the PI and Dr Chinedu Osuji</a> (Federal College of Education, Yola, Nigeria) (<a href="mailto:chinedu_osuji@fceyola.edu.ng">chinedu_osuji@fceyola.edu.ng</a>) and <a href="https://www.essex.ac.uk/people/COSTL74608/Tracey-Costley">Dr Tracey Costley</a> (University of Essex) are my collaborators.</p>
+  </div>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>&copy; Sophia Skoufaki</p>
+  </div>
+</footer>
+
+<div class="cookie-banner" id="cookieBanner">
+  <div class="cookie-text">We use cookies to personalise content and ads, to provide social media features and to analyse our traffic. We also share information about your use of our site with our social media, advertising and analytics partners.</div>
+  <div class="cookie-buttons">
+    <a href="#">Cookies settings</a>
+    <button class="cookie-accept" onclick="acceptCookies()">Accept</button>
+  </div>
+</div>
+
+<script>
+function acceptCookies() {
+  localStorage.setItem('cookieConsent', 'true');
+  document.getElementById('cookieBanner').classList.add('hidden');
+}
+
+if (localStorage.getItem('cookieConsent') === 'true') {
+  document.getElementById('cookieBanner').classList.add('hidden');
+}
+</script>
+
+</body>
+</html>
